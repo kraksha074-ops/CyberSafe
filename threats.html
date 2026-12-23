@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Threats | CyberSafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">🛡 CyberSafe</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="threats.html" class="active">Threats</a></li>
+                <li><a href="safety.html">Safety Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-heading">
+        <p class="tagline">KNOW THE RISKS</p>
+        <h1>Common Cyber <span>Threats</span></h1>
+        <p>Understand online threats to protect yourself in the digital world.</p>
+    </section>
+
+    <!-- Threat Cards -->
+
+    <section class="threat-container">
+
+        <!-- Phishing -->
+        <div class="threat-card" onclick="openThreat('phishing')">
+
+            <div class="card-icon">🎣</div>
+            <h2>Phishing</h2>
+
+            <p>
+                Phishing is a cyber attack where attackers send fake
+                emails or messages to trick people into sharing
+                personal information such as passwords or bank details.
+            </p>
+
+            <h4>How to Identify:</h4>
+
+            <ul>
+                <li>Suspicious links</li>
+                <li>Fake messages</li>
+                <li>Unexpected requests for personal details</li>
+            </ul>
+
+        </div>
+
+        <!-- Malware -->
+        <div class="threat-card" onclick="openThreat('malware')">
+
+            <div class="card-icon">🦠</div>
+            <h2>Malware</h2>
+
+            <p>
+                Malware is harmful software designed to damage
+                devices, disrupt systems or access information
+                without permission.
+            </p>
+
+            <h4>Examples:</h4>
+
+            <ul>
+                <li>Viruses</li>
+                <li>Ransomware</li>
+                <li>Spyware</li>
+            </ul>
+
+        </div>
+
+        <!-- Password Attacks -->
+        <div class="threat-card" onclick="openThreat('password')">
+
+            <div class="card-icon">🔑</div>
+            <h2>Password Attacks</h2>
+
+            <p>
+                Password attacks involve attempts to gain
+                unauthorized access to accounts by obtaining
+                or guessing passwords.
+            </p>
+
+            <h4>Warning Signs:</h4>
+
+            <ul>
+                <li>Unknown login alerts</li>
+                <li>Unexpected password reset messages</li>
+                <li>Unusual account activity</li>
+            </ul>
+
+        </div>
+
+        <!-- Unsafe Websites -->
+        <div class="threat-card" onclick="openThreat('unsafe')">
+
+            <div class="card-icon">🌐</div>
+            <h2>Unsafe Websites</h2>
+
+            <p>
+                Some websites may contain misleading information,
+                suspicious downloads or links that can put your
+                personal information at risk.
+            </p>
+
+            <h4>Be Careful Of:</h4>
+
+            <ul>
+                <li>Unknown website addresses</li>
+                <li>Unwanted downloads</li>
+                <li>Suspicious pop-ups</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Bottom Message -->
+
+    <section class="bottom-message">
+        <h2>Awareness is Your First Defence!</h2>
+        <p>Stay informed. Think before you click.</p>
+        <a href="safety.html" class="btn primary-btn">
+            Learn Safety Tips →
+        </a>
+    </section>
+
+    <!-- Diagram Popup -->
+
+    <div id="threatModal" class="threat-modal">
+
+        <div class="modal-content">
+
+            <button class="close-btn"
+                    onclick="closeThreat()">
+                &times;
+            </button>
+
+            <h2 id="modalTitle"></h2>
+
+            <img id="modalImage"
+                 src=""
+                 alt="Cybersecurity threat diagram">
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 CyberSafe | Stay Alert, Stay Safe.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

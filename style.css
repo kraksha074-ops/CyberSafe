@@ -1,0 +1,514 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0b1120;
+    color: #ffffff;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #101a2d;
+    border-bottom: 1px solid #1d2b45;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #65b8ff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #60a5fa;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 520px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: radial-gradient(
+        circle at 80% 50%,
+        #182b50,
+        #0b1120 60%
+    );
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline {
+    color: #60a5fa;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.description {
+    color: #aab8ce;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 14px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #3b82f6;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #2563eb;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 1px solid #3b82f6;
+    color: #60a5fa;
+}
+
+.secondary-btn:hover {
+    background: #162747;
+    transform: translateY(-3px);
+}
+
+/* Hero Visual */
+.hero-visual {
+    width: 330px;
+    height: 330px;
+    flex-shrink: 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shield {
+    font-size: 125px;
+    z-index: 2;
+    filter: drop-shadow(0 0 30px #3b82f6);
+}
+
+.circle {
+    position: absolute;
+    border: 1px solid #315a96;
+    border-radius: 50%;
+}
+
+.circle1 {
+    width: 260px;
+    height: 260px;
+}
+
+.circle2 {
+    width: 320px;
+    height: 320px;
+    border-color: #1c3863;
+}
+
+.secure-text {
+    position: absolute;
+    bottom: -15px;
+    color: #60a5fa;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about h2 span {
+    color: #60a5fa;
+}
+
+.about p {
+    color: #aab8ce;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Feature Cards */
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px 8% 70px;
+}
+
+.feature-card {
+    background: #111c30;
+    border: 1px solid #233653;
+    border-radius: 15px;
+    padding: 30px;
+    width: 280px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: #60a5fa;
+    box-shadow: 0 10px 30px #0c2345;
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+    color: #60a5fa;
+}
+
+.feature-card p {
+    color: #aab8ce;
+    line-height: 1.7;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #101a2d;
+    border-top: 1px solid #1d2b45;
+    color: #8493aa;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .description {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-visual {
+        transform: scale(0.85);
+    }
+}
+
+/* Threats Page */
+
+.page-heading {
+    text-align: center;
+    padding: 65px 20px 40px;
+}
+
+.page-heading h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.page-heading h1 span {
+    color: #60a5fa;
+}
+
+.page-heading p:last-child {
+    color: #aab8ce;
+    line-height: 1.7;
+}
+
+.threat-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px 8% 60px;
+}
+
+.threat-card {
+    width: 280px;
+    padding: 28px;
+    background: #111c30;
+    border: 1px solid #233653;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.threat-card:hover {
+    transform: translateY(-7px);
+    border-color: #60a5fa;
+    box-shadow: 0 10px 25px #0c2345;
+}
+
+.threat-card .card-icon {
+    font-size: 38px;
+}
+
+.threat-card h2 {
+    color: #60a5fa;
+    margin-bottom: 15px;
+}
+
+.threat-card p,
+.threat-card li {
+    color: #aab8ce;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.threat-card h4 {
+    margin: 20px 0 10px;
+    color: #ffffff;
+}
+
+.threat-card ul {
+    padding-left: 20px;
+}
+
+.bottom-message {
+    text-align: center;
+    padding: 45px 20px 65px;
+    background: #101a2d;
+}
+
+.bottom-message h2 {
+    margin-bottom: 12px;
+    color: #60a5fa;
+}
+
+.bottom-message p {
+    color: #aab8ce;
+    margin-bottom: 25px;
+}
+
+/* Safety Tips Page */
+
+.safety-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    padding: 20px 8% 60px;
+}
+
+.safety-card {
+    width: 280px;
+    background: #111c30;
+    border: 1px solid #233653;
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.safety-card:hover {
+    transform: translateY(-7px);
+    border-color: #60a5fa;
+}
+
+.safety-card span {
+    font-size: 35px;
+}
+
+.safety-card h3 {
+    color: #60a5fa;
+    margin: 18px 0 12px;
+}
+
+.safety-card p {
+    color: #aab8ce;
+    line-height: 1.7;
+}
+
+.tip-box {
+    text-align: center;
+    padding: 45px 20px 60px;
+    background: #101a2d;
+}
+
+.tip-box h2 {
+    color: #60a5fa;
+    margin-bottom: 20px;
+}
+
+.tip-box p {
+    color: #d1dced;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+/* Threat Cards - Responsive Layout */
+
+.threat-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.threat-card {
+    width: 100%;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.threat-card:hover {
+    transform: translateY(-5px);
+    border-color: #459BFF;
+    box-shadow: 0 0 20px rgba(69, 155, 255, 0.2);
+}
+
+/* Mobile View */
+
+@media (max-width: 650px) {
+    .threat-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Threat Diagram Popup */
+
+.threat-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(2, 7, 20, 0.92);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.threat-modal.show {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    background: #08152B;
+    border: 2px solid #168BFF;
+    border-radius: 18px;
+    padding: 25px;
+    width: 90%;
+    max-width: 900px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 0 30px rgba(22, 139, 255, 0.3);
+    text-align: center;
+}
+
+.modal-content h2 {
+    color: #65A5FF;
+    margin-bottom: 20px;
+}
+
+.modal-content img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 8px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: #36CFFF;
+}
+
+@media (max-width: 650px) {
+    .modal-content {
+        width: 100%;
+        padding: 15px;
+    }
+}
